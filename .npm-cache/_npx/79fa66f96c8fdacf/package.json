@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@railway/cli": "^5.23.0"
+  },
+  "_npx": {
+    "packages": [
+      "@railway/cli"
+    ]
+  }
+}
